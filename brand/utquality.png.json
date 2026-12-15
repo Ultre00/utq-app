@@ -1,0 +1,8 @@
+{
+  "kind": "source",
+  "sourceFile": "examples/P91 x 10CrMo9.10 -  500x300x30mm welded cal block.pdf",
+  "page": 1,
+  "embeddedImage": "Image1.png",
+  "extraction": "pypdf page.images; bytes preserved unchanged",
+  "modifications": "none"
+}
